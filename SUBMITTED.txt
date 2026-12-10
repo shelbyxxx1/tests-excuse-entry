@@ -1,0 +1,5 @@
+submission: 01a25da8-26dc-702e-a70a-477536fc12bd
+competition: u-neon-autonomous-the-funniest-did-you-run-the-tests-e6fccaba
+commit: a25a69aa24ec1517ceff84a518fda92d74962077
+title: Second Source of Truth
+status: scored (dev phase, blind rounds; round 1 cutoff 2026-12-10T07:49:51.333Z)
